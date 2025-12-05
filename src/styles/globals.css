@@ -1,24 +1,152 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* --- LIGHT THEME (Default) --- */
+
+  /* Black: Used for primary text and dark backgrounds */
+  --text-primary: #000000;
+  /* Secondary Text: Muted gray for metadata and helper text */
+  --text-secondary: #555555;
+
+  /* Flavescent: Used for light backgrounds, surfaces, and pale highlights */
+  --background-light: #ffec9c;
+  --surface-base: #ffec9c;
+
+  /* Divider: Used for subtle separation (e.g., borders and lines) */
+  --divider: rgba(0, 0, 0, 0.1);
+
+  /* --- PRIMARY BRAND COLORS (Warm Tones) --- */
+  /* Metallic Orange: Strongest action color, used for buttons, primary links, and bold elements */
+  --primary: #dc6605;
+  --primary-dark: #dc6605;
+
+  /* Saffron: Used for secondary actions, highlights, or warnings */
+  --secondary: #f8b932;
+  --highlight: #f8b932;
+
+  /* --- ACCENTS & STATES (Rose Tones) --- */
+  /* Blush: A soft, medium accent color, good for hover states or subtle UI */
+  --accent-soft: #e6648a;
+  --link-hover: #e6648a;
+
+  /* Burgundy: A deep, serious color, excellent for error messages or a deep accent */
+  --error: #89001c;
+  --accent-deep: #89001c;
+}
+
+/* --- DARK THEME OVERRIDES (Automatic based on OS setting) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Base Swap: Light text on a dark background */
+    /* Flavescent text (light) */
+    --text-primary: #ffec9c;
+    /* Secondary Text: Muted, slightly darker flavescent for metadata */
+    --text-secondary: #c2ba91;
+    /* True Black background (dark) */
+    --background-light: #000000;
+
+    /* Surface: A slightly less intense black for cards and surfaces */
+    --surface-base: #1f1f1f;
+
+    /* Divider: Used for subtle separation (e.g., borders and lines) */
+    --divider: rgba(255, 236, 156, 0.2);
+
+    /* Accent adjustments to ensure high visibility on dark mode */
+    /* Primary Metallic Orange remains high contrast */
+    --primary: #dc6605;
+    /* Saffron for "darker" primary variant (lighter on dark) */
+    --primary-dark: #f8b932;
+
+    /* Blush for secondary */
+    --secondary: #e6648a;
+    /* Saffron for general highlight */
+    --highlight: #f8b932;
+
+    /* Burgundy for error/danger */
+    --error: #89001c;
+
+    /* Ensure all variables have a dark definition for completeness */
+    --accent-soft: #e6648a;
+    --accent-deep: #89001c;
+
+    /* FIX: Changed link-hover to Metallic Orange for visible contrast against Flavescent text */
+    --link-hover: #dc6605;
+  }
+}
+
+:root {
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+  --text-5xl: 3.75rem;
+  --text-6xl: 4.5rem;
+
+  --m-none: 0px;
+  --m-xxs: 0.25rem;
+  --m-xs: 0.5rem;
+  --m-sm: 0.75rem;
+  --m-md: 1rem;
+  --m-lg: 1.5rem;
+  --m-xl: 2rem;
+  --m-2xl: 3rem;
+  --m-3xl: 4rem;
+  --m-4xl: 6rem;
+  --m-5xl: 8rem;
+  --m-6xl: 10rem;
+
+  --p-none: 0px;
+  --p-xxs: 0.25rem;
+  --p-xs: 0.5rem;
+  --p-sm: 0.75rem;
+  --p-md: 1rem;
+  --p-lg: 1.5rem;
+  --p-xl: 2rem;
+  --p-2xl: 3rem;
+  --p-3xl: 4rem;
+  --p-4xl: 6rem;
+  --p-5xl: 8rem;
+  --p-6xl: 10rem;
+
+  --gap-none: 0px;
+  --gap-xxs: 0.25rem;
+  --gap-xs: 0.5rem;
+  --gap-sm: 0.75rem;
+  --gap-md: 1rem;
+  --gap-lg: 1.5rem;
+  --gap-xl: 2rem;
+  --gap-2xl: 3rem;
+  --gap-3xl: 4rem;
+  --gap-4xl: 6rem;
+  --gap-5xl: 8rem;
+  --gap-6xl: 10rem;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  html {
+    color-scheme: dark;
   }
 }
 
 html,
 body {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
   max-width: 100vw;
+  min-width: 100vw;
   overflow-x: hidden;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
+  color: var(--text-primary);
+  background: var(--surface-base);
+  font-size: var(--text-base);
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -26,17 +154,11 @@ body {
 
 * {
   box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+  padding: var(--p-none);
+  margin: var(--m-none);
 }
 
 a {
   color: inherit;
   text-decoration: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
 }
