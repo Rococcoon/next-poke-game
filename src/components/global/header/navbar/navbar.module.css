@@ -1,0 +1,19 @@
+.navbar {
+  align-items: center;
+  display: flex;
+  gap: var(--gap-md);
+  justify-content: center;
+}
+
+.navLink {
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: var(--text-lg);
+  font-weight: bold;
+  padding: var(--p-xs);
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: var(--link-hover);
+}
