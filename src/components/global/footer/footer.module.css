@@ -1,0 +1,10 @@
+.footer {
+  align-items: center;
+  border-top: 2px solid var(--divider);
+  display: flex;
+  gap: var(--gap-md);
+  justify-content: center;
+  margin: var(--m-lg);
+  padding: var(--p-sm);
+  width: 90vw;
+}

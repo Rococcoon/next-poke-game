@@ -1,0 +1,22 @@
+.pokeGameContainer {
+  align-items: center;
+  background-color: transparent;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--p-xl);
+  height: 70vh;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.title {
+  background-color: var(--primary);
+  box-shadow: 2px 2px 0px var(--secondary);
+  border: 1px solid var(--primary);
+  border-radius: 4px;
+  color: var(--background-light);
+  font-weight: bold;
+  padding: var(--p-xs) var(--p-sm);
+  text-decoration: none;
+}

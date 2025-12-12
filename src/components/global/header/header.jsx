@@ -6,7 +6,6 @@ const Header = () => {
 
   return (
     <header className={styles.header}>
-      <h1>Welcome</h1>
       <Navbar />
     </header>
   )

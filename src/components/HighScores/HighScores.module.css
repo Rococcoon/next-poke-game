@@ -1,0 +1,95 @@
+.highScoresContainer {
+  width: 90%;
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: var(--surface-base);
+  border: 3px solid var(--primary);
+  border-radius: 8px;
+  box-shadow: 8px 8px 0px var(--secondary);
+  color: var(--text-primary);
+}
+
+.highScoresContainer h1 {
+  font-size: 2.5rem;
+  color: var(--primary-dark);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--divider);
+  padding-bottom: 0.5rem;
+}
+
+.highScoresContainer h3 {
+  color: var(--secondary);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.scoreTableWrapper {
+  overflow-x: auto;
+}
+
+.scoreTableWrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  background-color: var(--background-light);
+  border: 1px solid var(--primary);
+}
+
+.scoreTableWrapper thead {
+  background-color: var(--primary);
+  color: var(--background-light);
+}
+
+.scoreTableWrapper th,
+.scoreTableWrapper td {
+  padding: 12px 15px;
+  text-align: left;
+  border: 1px solid var(--divider);
+}
+
+.scoreTableWrapper tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.scoreTableWrapper tbody tr:nth-child(even) {
+  background-color: rgba(0, 128, 128, 0.05);
+}
+
+.currentSessionRow {
+  font-weight: bold;
+  color: var(--accent-deep);
+  background-color: rgba(128, 0, 128, 0.1);
+}
+
+.scoreTableWrapper tbody tr:hover {
+  background-color: rgba(0, 128, 128, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  .highScoresContainer {
+    border-color: var(--primary);
+    box-shadow: 8px 8px 0px var(--secondary);
+  }
+
+  .scoreTableWrapper table {
+    background-color: var(--surface-base);
+    border-color: var(--primary);
+  }
+
+  .scoreTableWrapper thead {
+    background-color: var(--secondary);
+    color: var(--text-primary);
+  }
+
+  .scoreTableWrapper tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  .currentSessionRow {
+    color: var(--highlight);
+    background-color: rgba(178, 0, 178, 0.2);
+  }
+}

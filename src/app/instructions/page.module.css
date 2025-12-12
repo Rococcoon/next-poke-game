@@ -1,0 +1,103 @@
+.instructionsContent {
+  background-color: var(--surface-base);
+  border: 3px solid var(--primary);
+  border-radius: 8px;
+  box-shadow: 8px 8px 0px var(--secondary);
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 2rem;
+  width: 90%;
+}
+
+.instructionsContent h1 {
+  border-bottom: 3px dashed var(--divider);
+  color: var(--primary-dark);
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  text-align: center;
+}
+
+.instructionsContent h2 {
+  border-left: 5px solid var(--secondary);
+  color: var(--secondary);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+  padding-left: 10px;
+}
+
+.intro {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.rulesSection ol,
+.levelSection ul {
+  list-style-type: none;
+  padding-left: 25px;
+}
+
+.ruleItem,
+.levelItem {
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  padding-left: 10px;
+  position: relative;
+}
+
+.ruleItem:before {
+  color: var(--secondary);
+  content: "▶";
+  font-size: 1.2rem;
+  left: -25px;
+  position: absolute;
+  top: 0;
+}
+
+.levelItem:before {
+  color: var(--primary);
+  content: "★";
+  font-size: 1.2rem;
+  left: -25px;
+  position: absolute;
+  top: 0;
+}
+
+.tip {
+  background-color: rgba(0, 128, 128, 0.1);
+  border: 1px dashed var(--primary);
+  border-radius: 4px;
+  font-style: italic;
+  font-weight: 500;
+  margin-top: 3rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  .instructionsContent {
+    background-color: var(--surface-base);
+    border-color: var(--primary);
+    box-shadow: 8px 8px 0px var(--secondary);
+  }
+
+  .instructionsContent h1 {
+    border-bottom-color: var(--divider);
+    color: var(--primary);
+  }
+
+  .rulesSection ol,
+  .levelSection ul {
+    color: var(--text-secondary);
+  }
+
+  .tip {
+    background-color: rgba(178, 0, 178, 0.1);
+    border-color: var(--secondary);
+  }
+}

@@ -1,11 +1,10 @@
 import styles from "./page.module.css";
+import PokeGame from "@/components/PokeGame/PokeGame";
 
-export default function PokeGame() {
+export default function PokeGamePage() {
   return (
-    <div className={styles.page}>
-      <main>
-        <h1>The Game Page</h1>
-      </main>
-    </div>
+    <main>
+      <PokeGame />
+    </main>
   );
 }

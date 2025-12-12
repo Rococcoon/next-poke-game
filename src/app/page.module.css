@@ -1,0 +1,143 @@
+.homeContent {
+  align-content: center;
+  background-color: var(--surface-base);
+  border: 3px solid var(--primary);
+  border-radius: 8px;
+  box-shadow: 10px 10px 0px var(--secondary);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-bottom: 5rem;
+  max-width: 600px;
+  padding: 3rem 2rem;
+  text-align: center;
+  width: 90%;
+}
+
+.homeContent h1 {
+  color: var(--primary-dark);
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.tagline {
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+  font-style: italic;
+  margin-bottom: 3rem;
+}
+
+.gameSummary {
+  border-bottom: 1px dashed var(--divider);
+  border-top: 1px dashed var(--divider);
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+}
+
+.gameSummary h2 {
+  color: var(--secondary);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.gameSummary p {
+  margin-bottom: 1.5rem;
+}
+
+.linkButtonPrimary,
+.linkButtonSecondary {
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+  font-weight: bold;
+  margin-top: 1.5rem;
+  padding: 15px 30px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.1s ease;
+}
+
+.linkButtonPrimary {
+  background-color: var(--primary);
+  border: 2px solid var(--primary-dark);
+  box-shadow: 4px 4px 0px var(--secondary);
+  color: var(--background-light);
+  font-size: 1.3rem;
+}
+
+.linkButtonPrimary:hover {
+  background-color: var(--primary-dark);
+  box-shadow: 2px 2px 0px var(--secondary);
+  transform: translate(2px, 2px);
+}
+
+.linkButtonSecondary {
+  background-color: transparent;
+  border: 2px solid var(--secondary);
+  color: var(--secondary);
+  font-size: 1rem;
+  margin-top: 0;
+  padding: 10px 20px;
+}
+
+.linkButtonSecondary:hover {
+  background-color: var(--secondary);
+  color: var(--surface-base);
+  transform: translateY(-1px);
+}
+
+.scoreLink {
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+.scoreLink a {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.scoreLink a:hover {
+  color: var(--accent-soft);
+  text-decoration: underline;
+}
+
+@media (prefers-color-scheme: dark) {
+  .homeContent {
+    background-color: var(--surface-base);
+    border-color: var(--primary);
+    box-shadow: 10px 10px 0px var(--secondary);
+  }
+
+  .homeContent h1 {
+    color: var(--primary);
+  }
+
+  .linkButtonPrimary {
+    background-color: var(--primary);
+    border-color: var(--primary-dark);
+    color: var(--text-primary);
+  }
+
+  .linkButtonPrimary:hover {
+    background-color: var(--primary-dark);
+    box-shadow: 2px 2px 0px var(--secondary);
+  }
+
+  .linkButtonSecondary {
+    border-color: var(--secondary);
+    color: var(--secondary);
+  }
+
+  .linkButtonSecondary:hover {
+    background-color: var(--secondary);
+    color: var(--surface-base);
+  }
+
+  .scoreLink a {
+    color: var(--text-secondary);
+  }
+}

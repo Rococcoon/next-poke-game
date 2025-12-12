@@ -1,10 +1,11 @@
 import styles from "./page.module.css";
+import HighScores from "@/components/HighScores/HighScores";
 
-export default function HighScores() {
+export default function HighScoresPage() {
   return (
     <div className={styles.page}>
       <main>
-        <h1>The High Scores Page</h1>
+        <HighScores />
       </main>
     </div>
   );

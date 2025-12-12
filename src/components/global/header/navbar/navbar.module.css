@@ -1,19 +1,56 @@
 .navbar {
   align-items: center;
+  border-bottom: 2px solid var(--divider);
   display: flex;
   gap: var(--gap-md);
   justify-content: center;
+  margin-bottom: var(--gap-xl);
+  padding-bottom: var(--p-sm);
+  width: 100vw;
 }
 
 .navLink {
+  border: 1px solid var(--primary);
+  border-radius: 4px;
   color: var(--text-primary);
   cursor: pointer;
   font-size: var(--text-lg);
   font-weight: bold;
-  padding: var(--p-xs);
-  transition: color 0.3s ease;
+  padding: var(--p-xs) var(--p-sm);
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.1s ease;
 }
 
 .navLink:hover {
-  color: var(--link-hover);
+  background-color: var(--primary);
+  box-shadow: 2px 2px 0px var(--secondary);
+  color: var(--background-light);
+  transform: translateY(-2px);
+}
+
+.navLink.active {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+  box-shadow: 2px 2px 0px var(--primary-dark);
+  color: var(--surface-base);
+}
+
+@media (prefers-color-scheme: dark) {
+  .navLink {
+    border-color: var(--text-secondary);
+  }
+
+  .navLink:hover {
+    background-color: var(--primary);
+    box-shadow: 2px 2px 0px var(--secondary);
+    color: var(--surface-base);
+  }
+
+  .navLink.active {
+    background-color: var(--secondary);
+    color: var(--text-primary);
+  }
 }

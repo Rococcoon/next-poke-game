@@ -1,7 +1,29 @@
+// jsconfig.json (Located in your project root)
 {
   "compilerOptions": {
+    // 🚨 CRITICAL: This tells the compiler to recognize and preserve JSX syntax.
+    "jsx": "preserve", 
+    
+    // Required by Next.js to determine which module resolution strategy to use
+    "moduleResolution": "bundler", 
+    
+    // This enables the features you're using (like @ts-check)
+    "checkJs": true,
+    "allowJs": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+
+    // Your path alias for '@/utils/FetchData.js'
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"] 
     }
-  }
+  },
+  
+  // Ensure the compiler includes all relevant files, including .jsx
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
 }
